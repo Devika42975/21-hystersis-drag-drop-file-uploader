@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drag & Drop File Uploader</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="header-content">
+                <h1>📁 Drag & Drop File Uploader</h1>
+                <p class="subtitle">Drop your files here or click to browse</p>
+            </div>
+        </header>
+
+        <!-- Upload Area -->
+        <section class="upload-section">
+            <div class="upload-area" id="uploadArea">
+                <div class="upload-content">
+                    <div class="upload-icon">📤</div>
+                    <h2>Drag & Drop Files Here</h2>
+                    <p>or</p>
+                    <button class="browse-btn" id="browseBtn">Browse Files</button>
+                    <p class="upload-hint">Supports images, documents, and more</p>
+                </div>
+                <input type="file" id="fileInput" multiple accept="*/*" hidden>
+            </div>
+        </section>
+
+        <!-- File List -->
+        <section class="files-section" id="filesSection">
+            <div class="files-header">
+                <h3>Uploaded Files</h3>
+                <span class="file-count" id="fileCount">0 files</span>
+            </div>
+            <div class="files-container" id="filesContainer">
+                <div class="empty-state">
+                    <div class="empty-icon">📂</div>
+                    <p class="empty-message">No files uploaded yet</p>
+                    <p class="empty-hint">Drag files here or click browse to get started</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Error Message -->
+        <div class="error-message" id="errorMessage"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
